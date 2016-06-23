@@ -1,8 +1,9 @@
 ### WebView Action:
 Inject JS into the webview when you click on a view.
 There are two ways to inject JS:
+
 1. Directly as string: This is for injecting static JS code with no arguments. 
-2. From `wvActionStorage` Hashmap: We execute JS code, stored in a Hashmap which be modified by us dynamically.
+2. From `wvActionStorage` Hashmap: We execute JS code, stored in a Hashmap which be can modified by us dynamically.
 This is for injecting dynamic JS code with arguments (Example OTP fill and submit)
 
 
