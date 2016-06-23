@@ -12,7 +12,4 @@ Execute a specific method for a view when a certain event is triggered. For exam
 
 ```{"function": "setText" , "args" :[{"class":"String" , "value":"123456"}]}```
 
-Relevant code:
 
-1. [TriggerInterface](/json2view/src/main/java/com/avocarrot/json2view/TriggerInterface.java)
- 
