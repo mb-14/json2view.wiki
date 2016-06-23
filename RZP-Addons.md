@@ -8,5 +8,6 @@ This is for injecting dynamic JS code with arguments (Example OTP fill and submi
 
 ### Trigger Event:
 Execute a specific method for a view when a certain event is triggered. For example: textView.setText("123456") when OTP SMS is received. The method to execute and arguments will be passed as a JSONObject in the following format:
-```{"function": "setText" , "args" :[{"class":"String" , "value":"123456"}]}
+
+```{"function": "setText" , "args" :[{"class":"String" , "value":"123456"}]}```
  
