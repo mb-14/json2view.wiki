@@ -11,6 +11,8 @@ This is for injecting dynamic JS code with arguments (Example OTP fill and submi
 Execute a specific method for a view when a certain event is triggered. For example: textView.setText("123456") when OTP SMS is received. The method to execute and arguments will be passed as a JSONObject in the following format:
 
 ```{"function": "setText" , "args" :[{"class":"String" , "value":"123456"}]}```
+
 Relevant code:
-[TriggerInterface](json2view/src/main/java/com/avocarrot/json2view/TriggerInterface.java)
+
+1. [TriggerInterface](/json2view/src/main/java/com/avocarrot/json2view/TriggerInterface.java)
  
